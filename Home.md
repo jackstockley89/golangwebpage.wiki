@@ -12,9 +12,9 @@ _[[Local Stack]]_
 ### Deployment:
 
 #### Kubernetes:
-[[Kubernetes Job]]
+_[[Kubernetes Job]]_
 
 ### Encryption Tools:
 
 #### GitHub:
-[[Mozilla Sops]]
+_[[Mozilla Sops]]_
